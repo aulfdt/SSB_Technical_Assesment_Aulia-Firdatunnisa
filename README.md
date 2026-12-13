@@ -173,8 +173,7 @@ Untuk mereproduksi proses analisis:
 3. Tempatkan seluruh file CSV sumber pada direktori data yang sesuai.
 4. Sesuaikan lokasi file dan konfigurasi database pada skrip eksekusi SQL jika diperlukan.
 5. Jalankan skrip SQL secara berurutan mulai dari `01_data_exploration.sql`.
-6. Jalankan `07_export_for_looker.sql` untuk menyiapkan dataset yang akan digunakan pada dashboard.
-7. Hubungkan dataset hasil ekspor ke Looker Studio untuk melihat visualisasi analisis.
+6. Hubungkan dataset hasil ekspor ke Looker Studio untuk melihat visualisasi analisis.
 
 ## 12. Dokumentasi Proyek
 
