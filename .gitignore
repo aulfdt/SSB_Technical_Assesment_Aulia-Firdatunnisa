@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# DuckDB temporary files
+*.wal
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
